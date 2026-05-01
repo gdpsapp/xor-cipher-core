@@ -16,7 +16,7 @@ name = "_xor_cipher_core"
 crate-type = ["cdylib"]
 
 [dependencies.pyo3]
-version = "0.25.1"
+version = "0.28.3"
 features = ["extension-module", "generate-import-lib"]
 
 [dependencies.xor-cipher]
